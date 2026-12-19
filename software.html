@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software | Isaac Osei</title>
+<meta name="description" content="Programs I've written, from a controls study of Auto-Tune to desktop apps in Python.">
+<meta property="og:title" content="Software | Isaac Osei">
+<meta property="og:description" content="Programs I've written, from a controls study of Auto-Tune to desktop apps in Python.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1b2e'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%237cc4f2' stroke-width='3'/%3E%3Ctext x='32' y='40' font-family='Arial' font-weight='800' font-size='20' fill='%237cc4f2' text-anchor='middle'%3EIO%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/css/site.css">
+</head>
+<body>
+<canvas id="linkage" aria-hidden="true"></canvas>
+<div class="page">
+<header class="nav">
+  <div class="wrap">
+    <a class="monogram" href="index.html" aria-label="Isaac Osei, home">IO</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="software.html" aria-current="page">Software</a></li>
+    <li><a href="competitions.html">Competitions</a></li>
+    <li><a href="mechanical.html">Mechanical Design</a></li>
+    <li><a href="research.html">Research &amp; Industry</a></li>
+    <li><a class="resume-link" href="static/Isaac_Osei_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+    </ul>
+  </div>
+</header>
+<main>
+<section class="page-head">
+  <div class="wrap">
+    <h1>Software</h1>
+    <p class="lede">Programs I've written, from a controls study of Auto-Tune to desktop apps in Python.</p>
+    <ul class="jump"><li><a href="#autotune">Control in Auto-Tune</a></li><li><a href="#python-apps">112 Paint & Sudoku</a></li></ul>
+  </div>
+</section>
+<section class="projects"><div class="wrap">
+  <article class="project" id="autotune">
+    <div class="gallery" tabindex="0" aria-label="Control in Auto-Tune images">
+      <figure>
+        <div class="frame"><img src="static/img/autotune-app.png" alt="The MATLAB Auto-Tune app with controls on the left and a pitch-over-time plot" loading="lazy"></div>
+        <figcaption>The app: pick a clip, key and retune speed, then compare input and corrected pitch</figcaption>
+      </figure>
+      <figure>
+        <div class="frame video"><video controls playsinline preload="none" poster="static/img/autotune-studio-poster.jpg"><source src="static/video/autotune-studio.mp4" type="video/mp4">Your browser can't play this video.</video></div>
+        <figcaption>Recording the final track in the studio</figcaption>
+      </figure>
+      <figure>
+        <div class="frame"><img src="static/img/autotune-presenting.jpg" alt="Isaac presenting the Control in Auto-Tune title slide to the class" loading="lazy"></div>
+        <figcaption>Presenting the project to the class</figcaption>
+      </figure>
+      <figure>
+        <div class="frame"><img src="static/img/autotune-concept.jpg" alt="Slide showing a keyboard and the three steps: where are you, where should you be, shift you back" loading="lazy"></div>
+        <figcaption>The idea in three steps: measure, pick the target note, shift</figcaption>
+      </figure>
+      <figure>
+        <div class="frame"><img src="static/img/autotune-block-diagram.jpg" alt="Block diagram: pitch detector, smoothing filter, nearest note, summing junction, controller, pitch shifter" loading="lazy"></div>
+        <figcaption>Auto-Tune as a control loop</figcaption>
+      </figure>
+    </div>
+    <div class="info">
+      <div class="meta">Feedback controls course project &middot; MATLAB</div>
+      <h3>Control in Auto-Tune</h3>
+      <p class="summary">Pitch correction treated as a control problem. I built an Auto-Tune app in <b>MATLAB</b>, then used it to break down the control scheme that music pitch correction relies on.</p>
+      <p class="my-role"><strong>My role:</strong> I built the app, ran the analysis and presented it to the class.</p>
+      <ul class="results">
+        <li>Mapped Auto-Tune onto a block diagram: pitch detector (sensor), smoothing filter, nearest in-key note (reference), retune speed (controller) and a TD-PSOLA pitch shifter (actuator)</li>
+        <li>Processes audio in 1024-sample frames at 44.1 kHz and snaps each frame to the nearest note in the chosen key and scale</li>
+        <li>Injected noise as a disturbance and tested the four standard inputs as singing cases: a held off-key note (constant), jumping notes (step), slides (ramp) and vibrato (sinusoid)</li>
+        <li>Showed the correction is <b>feedforward</b>: the shift comes from the input pitch, and the output is measured only to report the remaining error</li>
+        <li>Wrapped up with a finished track, with beats, from a studio recording session</li>
+      </ul>
+      <ul class="chips" aria-label="Tools and skills"><li>MATLAB</li><li>Signal Processing Toolbox</li><li>Feedback control</li><li>Audio DSP</li></ul>
+      <div class="links"><a class="btn" href="https://github.com/IndomiePepperChicken/MATLAB_AutoTune" target="_blank" rel="noopener">Code on GitHub</a><a class="btn" href="https://docs.google.com/presentation/d/1LKASqFTxLjai2sPsf08BcyoT-lepHGGI/edit?usp=sharing" target="_blank" rel="noopener">View the slides</a></div>
+    </div>
+  </article>
+  <article class="project" id="python-apps">
+    <div class="gallery" tabindex="0" aria-label="112 Paint and Sudoku images">
+      <figure>
+        <div class="frame"><img src="static/img/sudoku.png" alt="Sudoku game window with a partly filled grid and number pad" loading="lazy"></div>
+        <figcaption>Sudoku, designed to match the feel of the NYT version</figcaption>
+      </figure>
+      <figure>
+        <div class="frame"><img src="static/img/paint-ui.png" alt="112 Paints app with toolbar and color palette" loading="lazy"></div>
+        <figcaption>112 Paints interface</figcaption>
+      </figure>
+      <figure>
+        <div class="frame"><img src="static/img/paint-smiley.png" alt="Smiley face drawn in 112 Paints" loading="lazy"></div>
+        <figcaption>A quick drawing to show the tools in action</figcaption>
+      </figure>
+    </div>
+    <div class="info">
+      <div class="meta">Software project &middot; Python</div>
+      <h3>112 Paint and Sudoku</h3>
+      <p class="summary">Two desktop apps built from scratch in <b>Python</b>: a drawing program inspired by Microsoft Paint and a Sudoku game modeled on the New York Times version.</p>
+      <p class="my-role"><strong>My role:</strong> I designed the interfaces, the drawing tools and the game logic.</p>
+      <ul class="results">
+        <li>Paint app with brush, shape and fill tools and a full color palette</li>
+        <li>Sudoku with hints, candidate-number mode and a clean NYT-style look</li>
+      </ul>
+      <ul class="chips" aria-label="Tools and skills"><li>Python</li><li>UI design</li><li>Game logic</li></ul>
+    </div>
+  </article>
+</div></section>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let's talk!</h2>
+    <p class="lede">If you're looking for someone with experience in mechanical design, robotics and product development, or you just want to get to know me better, reach out. The fastest way to reach me is email.</p>
+    <div class="contact-row">
+      <a class="btn solid" href="mailto:ioseiwork@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 5.5h18v13H3zM3.5 6l8.5 7 8.5-7"/></svg> Email me</a>
+      <a class="btn" href="static/Isaac_Osei_Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M6 2.5h8l4 4v15H6zM14 2.5v4h4M9 12h6M9 16h6"/></svg> View resume</a>
+      <div class="socials">
+  <a href="https://www.linkedin.com/in/isaac-osei-/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.6 4.77 6V21h-4v-5.1c0-1.22-.02-2.8-1.7-2.8-1.71 0-1.97 1.33-1.97 2.7V21h-4z"/></svg></a>
+  <a href="https://github.com/IndomiePepperChicken" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
+  <a href="mailto:ioseiwork@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 5.5h18v13H3zM3.5 6l8.5 7 8.5-7"/></svg></a>
+</div>
+    </div>
+  </div>
+</section>
+</main>
+</div>
+<script src="static/js/site.js"></script>
+</body>
+</html>

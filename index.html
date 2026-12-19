@@ -1,372 +1,159 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<!-- Meta tags for social media banners, these should be filled in appropriately as they are your "business card" -->
-<!-- Replace the cozzzntent tag with appropriate information -->
-<meta content="DESCRIPTION META TAG" name="description">
-<meta content="SOCIAL MEDIA TITLE TAG" property="og:title">
-<meta content="SOCIAL MEDIA DESCRIPTION TAG TAG" property="og:description">
-<meta content="URL OF THE WEBSITE" property="og:url">
-<!-- Path to banner image, should be in the path listed below. Optimal dimensions are 1200X630-->
-<meta content="static/image/your_banner_image.png" property="og:image">
-<meta content="1200" property="og:image:width">
-<meta content="630" property="og:image:height">
-<meta content="TWITTER BANNER TITLE META TAG" name="twitter:title">
-<meta content="TWITTER BANNER DESCRIPTION META TAG" name="twitter:description">
-<!-- Path to banner image, should be in the path listed below. Optimal dimensions are 1200X600-->
-<meta content="static/images/your_twitter_banner_image.png" name="twitter:image">
-<meta content="summary_large_image" name="twitter:card">
-<!-- Keywords for your paper to be indexed by-->
-<meta content="" name="keywords">
-<meta content="width=device-width, initial-scale=1" name="viewport">
-<title>Isaac Osei Portfolio</title>
-<link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
-<link href="static/css/bulma.min.css" rel="stylesheet">
-<link href="static/css/bulma-carousel.min.css" rel="stylesheet">
-<link href="static/css/bulma-slider.min.css" rel="stylesheet">
-<link href="static/css/fontawesome.all.min.css" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" rel="stylesheet">
-<link href="static/css/index.css" rel="stylesheet">
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-<script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
-<script defer src="static/js/fontawesome.all.min.js"></script>
-<script src="static/js/bulma-carousel.min.js"></script>
-<script src="static/js/bulma-slider.min.js"></script>
-<script src="static/js/index.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isaac Osei | Mechanical Engineering, Carnegie Mellon</title>
+<meta name="description" content="Portfolio of Isaac Osei, mechanical engineering student at Carnegie Mellon: robotics, product design, competitions and software.">
+<meta property="og:title" content="Isaac Osei | Mechanical Engineering, Carnegie Mellon">
+<meta property="og:description" content="Portfolio of Isaac Osei, mechanical engineering student at Carnegie Mellon: robotics, product design, competitions and software.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1b2e'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%237cc4f2' stroke-width='3'/%3E%3Ctext x='32' y='40' font-family='Arial' font-weight='800' font-size='20' fill='%237cc4f2' text-anchor='middle'%3EIO%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/css/site.css">
 </head>
 <body>
+<canvas id="linkage" aria-hidden="true"></canvas>
+<div class="page">
+<header class="nav">
+  <div class="wrap">
+    <a class="monogram" href="index.html" aria-label="Isaac Osei, home">IO</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+    <li><a href="index.html" aria-current="page">Home</a></li>
+    <li><a href="software.html">Software</a></li>
+    <li><a href="competitions.html">Competitions</a></li>
+    <li><a href="mechanical.html">Mechanical Design</a></li>
+    <li><a href="research.html">Research &amp; Industry</a></li>
+    <li><a class="resume-link" href="static/Isaac_Osei_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+    </ul>
+  </div>
+</header>
+<main>
 <section class="hero">
-<div class="hero-body">
-<div class="container is-max-desktop">
-<div class="columns is-centered">
-<div class="column has-text-centered">
-<h1 class=h1 class="title is-1 is-size-3-mobile publication-title">Welcome to Isaac's Portfolio!</h1>
-<div class="is-size-5 publication-authors">
+  <div class="wrap hero-grid">
+    <div class="portrait-col">
+      <div class="portrait">
+        <img src="static/img/isaac.jpg" alt="Isaac Osei smiling in a safety vest, holding a baby goat" width="800" height="1000">
+      </div>
+    </div>
+    <div>
+      <h1 class="hero-name">Isaac<br>Osei</h1>
+      <p class="hero-tag">I design and build robots and products, then test them until they hold up.</p>
+      <dl class="title-block">
+        <div><dt>Discipline</dt><dd>Mechanical Engineering</dd></div>
+        <div><dt>School</dt><dd>Carnegie Mellon University</dd></div>
+        <div><dt>Graduating</dt><dd>May 2027</dd></div>
+      </dl>
+      <div class="hero-actions">
+        <a class="btn solid" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 5.5h18v13H3zM3.5 6l8.5 7 8.5-7"/></svg> Get in touch</a>
+        <a class="btn" href="static/Isaac_Osei_Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M6 2.5h8l4 4v15H6zM14 2.5v4h4M9 12h6M9 16h6"/></svg> View resume</a>
+        <div class="socials">
+  <a href="https://www.linkedin.com/in/isaac-osei-/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.6 4.77 6V21h-4v-5.1c0-1.22-.02-2.8-1.7-2.8-1.71 0-1.97 1.33-1.97 2.7V21h-4z"/></svg></a>
+  <a href="https://github.com/IndomiePepperChicken" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
+  <a href="mailto:ioseiwork@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 5.5h18v13H3zM3.5 6l8.5 7 8.5-7"/></svg></a>
 </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="work">
+  <div class="wrap">
+    <h2>My Work</h2>
+    <p class="lede">Projects sorted by type. Each page has photos, a description of what I did, and the outcome.</p>
+    <div class="categories">
+      <a class="category" href="mechanical.html">
+        <div class="cover"><img src="static/img/tacti-assembled.jpg" alt="" loading="lazy"></div>
+        <div class="body"><h3>Mechanical design</h3><p>ErrgoShell, a vertical-mouse shell, and Tacti-Chair, a portable chair for visually impaired hikers.</p><span class="count">2 projects</span></div>
+      </a>
+      <a class="category" href="research.html">
+        <div class="cover"><img src="static/img/rr-physical.jpg" alt="" loading="lazy" style="object-position:center 55%"></div>
+        <div class="body"><h3>Research and industry</h3><p>RESCUE Roller micro-robot research at CMU and natural gas pipeline design at Southern Company Gas.</p><span class="count">2 projects</span></div>
+      </a>
+      <a class="category" href="competitions.html">
+        <div class="cover"><img src="static/img/necklava-prototype.jpg" alt="" loading="lazy" style="object-position:center 30%"></div>
+        <div class="body"><h3>Competitions</h3><p>Vibrado (3rd place, QNX track), the Best Prototype Necklava neck guard, and three generations of combat robots.</p><span class="count">3 projects</span></div>
+      </a>
+      <a class="category" href="software.html">
+        <div class="cover"><img src="static/img/sudoku.png" alt="" loading="lazy" style="object-position:top"></div>
+        <div class="body"><h3>Software</h3><p>Control in Auto-Tune, a MATLAB pitch-correction study, plus two Python desktop apps.</p><span class="count">2 projects</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+<section id="skills">
+  <div class="wrap">
+    <h2>What I work with</h2>
+    <p class="lede">Tools I've used in projects.</p>
+    <div class="skills">
+      <div class="skill"><h3>Design and analysis</h3><ul class="chips"><li>SolidWorks</li><li>Onshape</li><li>Ansys</li><li>FEA</li><li>Hand calcs</li><li>2D drafting</li><li>ArcGIS</li></ul></div>
+      <div class="skill"><h3>Build and test</h3><ul class="chips"><li>3D printing</li><li>Rapid prototyping</li><li>Electronics</li><li>Experiment design</li><li>User research</li><li>Woodworking</li><li>CNC machining</li><li>Waterjet cutting</li><li>Laser cutting</li><li>Machine shop</li></ul></div>
+      <div class="skill"><h3>Programming</h3><ul class="chips"><li>C/C++</li><li>Python</li><li>MATLAB</li><li>QNX</li><li>ESP32</li><li>Raspberry Pi</li></ul></div>
+    </div>
+  </div>
+</section>
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lede">Most recent first.</p>
+    <ol class="timeline">
+    <li><div class="tl-card">
+      <div class="tl-head"><h3>Southern Company Gas</h3><span class="tl-date">May &ndash; Aug 2026</span></div>
+      <p class="tl-role">Engineering Design Intern &middot; Atlanta, GA</p>
+      <ul><li>Designed natural gas pipeline systems for homes and businesses in 5 communities</li><li>Rerouted a design to resolve a conflict with the City of Atlanta's planned sewer installation</li></ul><a class="more" href="research.html#southern-gas">See the project</a>
+    </div></li>
+    <li><div class="tl-card">
+      <div class="tl-head"><h3>DahVarsity AI</h3><span class="tl-date">May &ndash; Aug 2025</span></div>
+      <p class="tl-role">Marketing Intern &middot; Pittsburgh, PA</p>
+      <ul><li>Grew brand awareness and community engagement through 3 interactive events</li><li>Ran market analysis to find opportunities for product improvements</li></ul>
+    </div></li>
+    <li><div class="tl-card">
+      <div class="tl-head"><h3>Carnegie Mellon University</h3><span class="tl-date">May 2024 &ndash; Aug 2025</span></div>
+      <p class="tl-role">Robotics Apprentice &middot; Shred & Zoom Labs &middot; Two summers</p>
+      <ul><li>Summer 2024: built a test bed and ran 75+ locomotion experiments on gaps, sand and inclines</li><li>Summer 2025: wrote the ESP32 control and sensing software and redesigned the chassis to clip together</li></ul><a class="more" href="research.html#rescue-roller">See the research</a>
+    </div></li>
+    <li><div class="tl-card">
+      <div class="tl-head"><h3>Covestro</h3><span class="tl-date">Mar &ndash; Apr 2024</span></div>
+      <p class="tl-role">Engineering Intern &middot; Pittsburgh, PA</p>
+      <ul><li>Designed a hockey neck guard with Covestro, Bauer and the Pittsburgh Penguins</li><li>Won Best Prototype for the Necklava design</li></ul><a class="more" href="competitions.html#necklava">See the project</a>
+    </div></li>
+    <li><div class="tl-card">
+      <div class="tl-head"><h3>PCs for People</h3><span class="tl-date">Aug 2020 &ndash; Apr 2023</span></div>
+      <p class="tl-role">Technology Intern &middot; Aurora, CO</p>
+      <ul><li>Taught internet fundamentals to 50+ elementary students</li><li>Led lessons on Google Slides, Docs, Drawings and Sheets</li></ul>
+    </div></li>
+    </ol>
+  </div>
+</section>
+<section id="leadership">
+  <div class="wrap">
+    <h2>Leadership</h2>
+    <div class="roles">
+      <div class="role"><h3>National Society of Black Engineers</h3><p class="what">Treasurer</p><p>Manage the annual budget across 30+ events and negotiate funding with corporate partners.</p></div>
+      <div class="role"><h3>CMU Robotics Club</h3><p class="what">Industry Relations</p><p>Run sponsorship conversations with companies and support projects across disciplines.</p></div>
+      <div class="role"><h3>Residential Education</h3><p class="what">Resident Assistant</p><p>Build community among 25 residents through wellness-focused programming.</p></div>
+    </div>
+  </div>
+</section>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let's talk!</h2>
+    <p class="lede">If you're looking for someone with experience in mechanical design, robotics and product development, or you just want to get to know me better, reach out. The fastest way to reach me is email.</p>
+    <div class="contact-row">
+      <a class="btn solid" href="mailto:ioseiwork@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 5.5h18v13H3zM3.5 6l8.5 7 8.5-7"/></svg> Email me</a>
+      <a class="btn" href="static/Isaac_Osei_Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M6 2.5h8l4 4v15H6zM14 2.5v4h4M9 12h6M9 16h6"/></svg> View resume</a>
+      <div class="socials">
+  <a href="https://www.linkedin.com/in/isaac-osei-/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.6 4.77 6V21h-4v-5.1c0-1.22-.02-2.8-1.7-2.8-1.71 0-1.97 1.33-1.97 2.7V21h-4z"/></svg></a>
+  <a href="https://github.com/IndomiePepperChicken" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
+  <a href="mailto:ioseiwork@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 5.5h18v13H3zM3.5 6l8.5 7 8.5-7"/></svg></a>
 </div>
+    </div>
+  </div>
+</section>
+</main>
 </div>
-</div>
-</div>
-</section>
-
-<!-- Centered Featured Projects Section -->
-<section class="section">
-    <div class="container has-text-centered">
-        <h2 class="title is-3">Featured Projects</h2>
-        <div class="content is-medium">
-            <p>- ErrgoShell - Ergonomic Mouse Shell for computer mouse users</p> 
-            <p>- Tacti-Chair – tactile chair for visually impaired hikers</p>
-            <p>- Taco Bell – combat robot</p>
-            <p>- Python Game and App Projects – Sudoku and drawing app</p>
-            <p>- Rethink the Rink Make-a-Thon – Baklava-style neck guard</p>
-        </div>
-    </div>
-</section>
-
-<!-- Linkedin Link-->
-<section class="section has-text-centered">
-<span class="link-block">
-<a class="external-link button is-normal is-rounded is-dark" href="https://www.linkedin.com/in/isaac-osei-/" target="_blank">
-<span class="icon">
-<i class="fab fa-linkedin"></i>
-</span>
-<span>LinkedIn</span>
-</a>
-</span>
-
-<!-- Github link -->
-<span class="link-block">
-<a class="external-link button is-normal is-rounded is-dark" href="https://github.com/IceCreamSandwhich" target="_blank">
-<span class="icon">
-<i class="fab fa-github"></i>
-</span>
-<span>Code</span>
-</a>
-</span>
-</section>
-
-
-
-<!-- Combat Robot (intro) -->
-<section class="section is-light">
-    <div class="container">
-        <h2 class="title is-3">Combat Robot</h2>
-        <p>
-          My work with the Carnegie Mellon Robotics Club includes an ongoing project with a team of 4
-          where we build a 3lb combat Robot called TacoBell. This fearsome machine demands extensive use of
-          CAD (SolidWorks), hand calculations of forces and torque, and design reviews.
-        </p>
-    </div>
-</section>
-
-<!-- Combat media carousel -->
-<section class="section" id="combat">
-    <div class="container">
-        <div class="carousel" id="combat-carousel">
-          <!-- Slide 1: YouTube -->
-          <div class="item">
-            <div class="video-16x9">
-              <iframe src="https://www.youtube.com/embed/RymbIV0ihz4?enablejsapi=1"
-                title="TacoBell Combat Robot"
-                frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen>
-              </iframe>
-            </div>
-          </div>
-          <!-- Additional combat slides -->
-          <div class="item">
-            <img alt="Combat Robot" src="static/images/combat-tacobell-full-body.jpg">
-            <h2 class="subtitle has-text-centered">
-                TacoBell Combat Robot
-            </h2>
-          </div>
-          <!-- <div class="item">
-            <img alt="Combat Robot Assembly" src="static/images/combat-robot-assembly.jpg">
-            <h2 class="subtitle has-text-centered">
-                Assembly process of the combat robot components
-            </h2>
-          </div> -->
-        </div>
-    </div>
-</section>
-
-<!-- ErrgoShell-->
- <section class = "section is-light">
-    <div class = "container">
-        <h2 class = "title is -3"></h2>
-        <p>
-            My team set out to address the challenges faced by individuals with hand and wrist issues—particularly the difficulty many experience using traditional computer mice. While vertical mice offer a more ergonomic alternative, high-quality models often cost over $100, making them inaccessible to many users.
-            To solve this, we developed the ErrgoShell, an ergonomic attachment that fits over a standard computer mouse commonly found in libraries and computer labs. The shell transforms a regular mouse into a vertical-style device, providing improved comfort and reducing strain without requiring users to purchase expensive hardware.
-            I contributed as part of the design subteam, where I focused on optimizing the ergonomic geometry for user comfort and engineering a versatile clamp mechanism capable of adapting to a variety of mouse shapes.
-        </p>
-    </div>
- </section>
-
- <!-- ErrgoShell Carousel -->
-<section class="section" id="ErrgoShell">
-    <div class="container">
-        <div class="carousel results-carousel" id="ErrgoShell-carousel">
-            
-            <div class="item">
-                <img alt="ErrgoShell Prototype" src="static/images/">
-                <h2 class="subtitle has-text-centered">
-                    Physical prototype of the ErrgoShell
-                </h2>
-            </div>
-            
-            <div class="item">
-                <img alt="ErrgoShell Design" src="static/images/">
-                <h2 class="subtitle has-text-centered">
-                    ErrgoShell CAD Model 
-                </h2>
-            </div>
-            
-            <div class="item">
-                <img alt="Tacti-Chair Functionality" src="static/images/">
-                <h2 class="subtitle has-text-centered">
-                    ErrgoShell Engineering Drawings
-                </h2>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Tacti-Chair-->
-<section class="section is-light">
-    <div class="container">
-        <h2 class="title is-3">Tacti-Chair</h2>
-        <p>
-            Tacti-Chair is a recent project I undertook with a group of engineers. Our task was to make a chair for visually impaired hikers.
-            With Yosemite National Park as our environment we set out to creating an easily transportable, tactile and strong chair. The Puzzle like Tacti-Chair
-            was born out of our efforts to survey users and the national park, run hand and computer analysis on stresses and strain, and manufacture the chair. 
-        </p>
-    </div>
-</section>
-
-<!-- Tacti-Chair Carousel -->
-<section class="section" id="tacti-chair">
-    <div class="container">
-        <div class="carousel results-carousel" id="tacti-chair-carousel">
-            
-            <div class="item">
-                <img alt="Tacti-Chair Prototype" src="static/images/Tacti_Chair_ Assembled.jpg">
-                <h2 class="subtitle has-text-centered">
-                    Physical prototype of the Tacti-Chair
-                </h2>
-            </div>
-            
-            <div class="item">
-                <img alt="Tacti-Chair Design" src="static/images/Tacti_Chair_ Disassembled Pieces.jpg">
-                <h2 class="subtitle has-text-centered">
-                    Tacti-Chair design showcasing the puzzle-like assembly
-                </h2>
-            </div>
-            
-            <div class="item">
-                <img alt="Tacti-Chair Functionality" src="static/images/Taci_Chair_Sitting.jpg">
-                <h2 class="subtitle has-text-centered">
-                    Me pictured to showcase the strength of the chair able to withstand over 190 lbs. 
-                </h2>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Python Apps section -->
-<section class="section is-light">
-    <div class="container">
-        <h2 class="title is-3">112 Paint and Sudoku!</h2>
-        <p>
-            Utilizing Python I created a New York Times inspired version of Sudoku and a Microsoft Paints Inspired App. 
-        </p>
-    </div>
-</section> 
-
-<section class="section" id="python-projects">
-    <div class="container">
-        <div class="carousel results-carousel" id="python-carousel">
-            <div class="item">
-                <img alt="112 Paints" src="static/images/112 Paints.png">
-                <h2 class="subtitle has-text-centered">
-                    112 Paints UI. It is inviting and friendly for users.
-                </h2>
-            </div>
-            <div class="item">
-                <img alt="112 Paints Smiley" src="static/images/112 Paints Smily Face.png">
-                <h2 class="subtitle has-text-centered">
-                    Smiley face drawn to highlight functionality of paints app
-                </h2>
-            </div>
-            <div class="item">
-                <img alt="112 Sudoku" src="static/images/112 Sudoku.png">
-                <h2 class="subtitle has-text-centered">
-                    NYT Inspired Sudoku Project UI. Designed to simulate the aesthetic of the original
-                </h2>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Rethink the Rink Section -->
-<section class="section is-light">
-    <div class="container">
-        <h2 class="title is-3">Rethink The Rink</h2>
-        <p>
-            Necklava – Innovative Neck Protection for Hockey Players
-            My team developed the Necklava, a balaclava-inspired neck guard designed to improve player safety without sacrificing comfort or mobility.
-            As part of the Rethink The Rink 2024 challenge, we were tasked with creating better neck protection 
-            for hockey players following the tragic passing of former Pittsburgh Penguin Adam Johnson, which led to new safety mandates across leagues.
-            We ideated, prototyped, and presented our solution to a panel of experts from the Pittsburgh Penguins, Covestro, Bauer Hockey, 
-            and Carnegie Mellon University's College of Engineering. Our design focused on ergonomics, advanced materials, and player usability, 
-            resulting in an innovative approach to safety.
-        </p>
-    </div>
-</section>
-
-<!-- Rethink Image carousel -->
-<section class="section" id="rethink">
-    <div class="container">
-        <div class="carousel results-carousel" id="rethink-carousel">
-            <div class="item">
-                <img alt="Rethink_Prototype" src="static/images/Rethink_ Pose.jpg">
-                <h2 class="subtitle has-text-centered">
-                    Showcasing the award-winning prototype 
-                    from Rethink the Rink 2024, alongside the project poster.
-                </h2>
-            </div>
-            <div class="item">
-                <img alt="Rethink_Cad_Model" src="static/images/Rethink_ Cad Model.jpg">
-                <h2 class="subtitle has-text-centered">
-                    CAD model of a human head used to guide the design and fit of the Necklava prototype
-                </h2>
-            </div>
-            <div class="item">
-                <img alt="Rethink_Ansys_Sim" src="static/images/Rethink_ Ansys Sim.jpg">
-                <h2 class="subtitle has-text-centered">
-                    Image of simulation conducted on neck plate to measure capability to stand up to applied shear forces from hockey skate.
-                </h2>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="section">
-    <div class="container">
-        <h2 class="title is-3">Robotics Research</h2>
-        <div class="content"> 
-            This section showcases my research in search and robotics through the Rescue Rollers project with the Shred and Zoom Labs at Carnegie Mellon University. 
-            I have done work in micro-robot design through 3d modeling with onShape, robot control/localization, and locomotion studies.
-        </div>
-    </div>
-</section>
-
-<!-- Robotics Research Carousel -->
-<section class="section" id="robotics-research">
-    <div class="container">
-        <div class="carousel results-carousel" id="research-carousel">
-            <div class="item">
-                <img alt="Micro-robot Design" src="static/images/RR_Odometry_Full Body with Sensors On.jpg">
-                <h2 class="subtitle has-text-centered">
-                    Image of the Rescue Roller's Full Body With Sensors
-                </h2>
-            </div>
-
-            <!-- <div class="item">
-                <div class="video-16x9">
-                    <video controls>
-                        <source src="static/videos/RR_Driving.mp4" type="video/mp4">
-                        Your browser does not support the video tag.
-                    </video>
-                </div>
-                <h2 class="subtitle has-text-centered">
-                    Rescue Roller driving demonstration
-                </h2>
-            </div> -->
-
-            <div class="item">
-                <img alt="Locomotion Studies" src="static/images/RR_Locomotion_Testbed.jpg">
-                <h2 class="subtitle has-text-centered">
-                    Test bed for locomotion experiments
-                </h2>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Paper poster 
-<section class="hero is-small is-light">
-    <div class="hero-body">
-        <div class="container">
-            <h2 class="title">Documentation</h2>
-            <iframe height="550" src="static/pdfs/sample.pdf" width="100%">
-            </iframe>
-        </div>
-    </div>
-</section>
--->
-<section class="section">
-    <div class="container has-text-centered">
-        <h2 class="title is-3">Contact</h2>
-        <div class="content">Feel free to reach out via email at ioseiwork@gmail.com or connect with me on LinkedIn: https://www.linkedin.com/in/isaac-osei-/</div>
-    </div>
-</section>
-
-<footer class="footer">
-    <div class="container">
-        <div class="columns is-centered">
-            <div class="column is-8">
-                <div class="content">
-                    <p>
-                        This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the&nbsp;<a href="https://nerfies.github.io" target="_blank">Nerfies</a>&nbsp;project page.
-                        You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a href="http://creativecommons.org/licenses/by-sa/4.0/" rel="license" target="_blank">Creative
-                        Commons Attribution-ShareAlike 4.0 International License</a>.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
-</footer>
-
+<script src="static/js/site.js"></script>
 </body>
 </html>
